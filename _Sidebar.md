@@ -1,14 +1,14 @@
-* [Home]()
-* [Getting started]()
-* Database
-	- [Project goal]()
-		What do I want to reach with this project
-	- [Necessary knowledge & tools]()
-		What is needed to work with this project
-	- [Table and link descriptions]()
-		What are all the tables in the database and how do they relate to each other
-	- [Database helper]()
-		Explain how the database helper works and how it exports and imports the database
-* Website
-* [Current status]()
-* [Future goals]()
+* [Home](https://github.com/Zowiezo101/TheProDeoProject/wiki/Home)
+* [Getting started](https://github.com/Zowiezo101/TheProDeoProject/wiki/Getting-started)
+* [Database](https://github.com/Zowiezo101/TheProDeoProject/wiki/Database)
+	- [Project goal](https://github.com/Zowiezo101/TheProDeoProject/wiki/Database-goal)
+	- [Necessary knowledge & tools](https://github.com/Zowiezo101/TheProDeoProject/wiki/Database-needed)
+	- [Table and link descriptions](https://github.com/Zowiezo101/TheProDeoProject/wiki/Database-description)
+	- [Database helper](https://github.com/Zowiezo101/TheProDeoProject/wiki/Database-Helper)
+* [Website](https://github.com/Zowiezo101/TheProDeoProject/wiki/Website)
+	- [Project goal](https://github.com/Zowiezo101/TheProDeoProject/wiki/Website-goal)
+	- [Necessary knowledge & tools](https://github.com/Zowiezo101/TheProDeoProject/wiki/Website-needed)
+	- [Directory structure and code](https://github.com/Zowiezo101/TheProDeoProject/wiki/Website-description)
+	- [Website helper](https://github.com/Zowiezo101/TheProDeoProject/wiki/Website-Helper)
+* [Current status](https://github.com/Zowiezo101/TheProDeoProject/wiki/Current-status)
+* [Future goals](https://github.com/Zowiezo101/TheProDeoProject/wiki/Future-goals)
