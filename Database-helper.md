@@ -1,0 +1,1 @@
+An explanation on the database helper (database development environment) and how it works.

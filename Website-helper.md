@@ -1,0 +1,1 @@
+An explanation on the website helper (website development environment) and how it works.
