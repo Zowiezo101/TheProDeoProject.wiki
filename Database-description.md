@@ -1,0 +1,46 @@
+Tables from database helper:
+
+Replace aka with book for events and activities
+Replace activitys with activities
+add people_to_book, location_to_book and special_to_book
+
+activity_to_aka
+activity_to_event
+activity_to_parent
+activities
+activities_lang
+blog
+books
+books_lang
+event_to_aka
+event_to_parent
+events
+events_lang
+location_to_activity
+location_to_aka
+location_to_aka_lang
+locations
+locations_lang
+note_to_item
+note_to_source
+notes
+notes_lang
+people_to_activity
+people_to_aka
+people_to_aka_lang
+people_to_location
+people_to_parent
+peoples
+peoples_lang
+sources
+special_to_activity
+specials
+specials_lang
+type_gender
+type_item
+type_location
+type_note
+type_people
+type_special
+type_tribe
+users
