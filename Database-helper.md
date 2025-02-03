@@ -36,7 +36,7 @@ Commands are added using the `CommandHandler` class from `database\src\commands.
 | export_database | Exports the database to the SQL file | Applies to all languages |
 | prepare_translation | Creates directory structure for the selected language | No effect if directories already exists |
 
-#### ***Tip***: 
+#### Tip: 
 Try to keep the following suggestions in mind when using different commands than the default:
 - Try to seperate read and write commands, and execute the read commands first. By importing the text files to the database and then exporting the database back to the text files, you can check the text files to see if there were any problems with the process.
 - Read/write the link tables first and then the main tables. If you use any text file commands (see explanation below), these commands may create, delete or merge records in linked tables as well if necessary. Therefore the linked tables need to have up-to-date values to prevent incorrect data.
