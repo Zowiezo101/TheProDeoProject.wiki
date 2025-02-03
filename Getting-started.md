@@ -1,6 +1,6 @@
 # What do you need
 Before you start, I suggest having the following software installed on your computer:
-* [GIT](https://git-scm.com/downloads) or any version control software that supports GIT (For example [SmartGit](https://www.syntevo.com/smartgit/))
+* [Git](https://git-scm.com/downloads) or any version control software that supports Git (For example [SmartGit](https://www.syntevo.com/smartgit/))
 * [Docker](https://www.docker.com/), which also installs the necessary WLS (Windows Subsystem for Linux) in case of Windows.
 
 Some other suggestions which are optional but highly adviced:
@@ -8,7 +8,7 @@ Some other suggestions which are optional but highly adviced:
 * A texteditor like [Notepad++](https://notepad-plus-plus.org/)
 
 ## Version Control Software
-If you use an IDE that also supports GIT, you do not necessarily need extra version control software. If you do decide to use the version control software integrated in an IDE, there's a chance you need to manually load the submodules with the commands `git submodule init` and `git submodule update` in the main repository. This only needs to be done once for the submodules to be properly registered by the IDE
+If you use an IDE that also supports Git, you do not necessarily need extra version control software. If you do decide to use the version control software integrated in an IDE, there's a chance you need to manually load the submodules with the commands `git submodule init` and `git submodule update` in the main repository. This only needs to be done once for the submodules to be properly registered by the IDE
 
 ## Docker
 Docker is used to create a virtual environment on your computer. This allows you to have all the necessary tools to run a webserver and MySQL server on your computer, without actually installing all these tools. After installation the PC will need to restart and if you use Windows it will ask you to install WSL (Windows Subsystem for Linux). Docker will not work without this on a Windows computer, so you need this component.
