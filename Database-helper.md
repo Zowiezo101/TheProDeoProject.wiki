@@ -60,30 +60,50 @@ When creating new records or deleting records in any of the main tables, the lin
 
 ### Examples
 
-**New**
-```NAME (-1) [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
-	{DATA}```
+#### New
+```
+NAME (-1) [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
+	{DATA}
+```
 or
-```NAME () [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
-	{DATA}```
+```
+NAME () [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
+	{DATA}
+```
 
-**Delete**
-```NAME (ID-) [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
-	{DATA}```
+***
+
+#### Delete
+```
+NAME (ID-) [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
+	{DATA}
+```
 or
-```NAME (-ID) [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
-	{DATA}```
+```
+NAME (-ID) [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
+	{DATA}
+```
 
-**Copy**
-```NAME (*ID) [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
-	{DATA}```
+***
+
+#### Copy
+```
+NAME (*ID) [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
+	{DATA}
+```
 or
-```NAME (ID*) [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
-	{DATA}```
+```
+NAME (ID*) [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
+	{DATA}
+```
 
-**Merge**
-```NAME (ID1+ID2) [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
-	{DATA}```
+***
+
+#### Merge
+```
+NAME (ID1+ID2) [BOOK_START_ID BOOK_START_CHAP:BOOK_START_VERS - BOOK_END_ID BOOK_END_CHAP:BOOK_END_VERS]
+	{DATA}
+```
 	
 **Important**
 When using the merge command, a record is merged from ID1 to ID2 and not the other way around. So any records linked to ID1 are updated to link to ID2.
@@ -91,37 +111,38 @@ When using the merge command, a record is merged from ID1 to ID2 and not the oth
 ## Structure
 This section will provide a short description of all the files of the database helper and their purpose:
 
-|- files					Text file directory
-| |- translate_nl			Directory for all Dutch text files (default language)
-| |- translate_en			Directory for all English text files
-|- sql						SQL file directory
-| |- bible.sql				The SQL file used to import/export the database
-|- src						Python source file directory
-| |- checks					Containing all source files related to checking the database
-| | |- \_\_init\_\_.py		Used to mark directory as Python package
-| | |- database_check.py	Unfinished stub for checking the database contents
-| |- database				Containing all source files related to accessing the database
-| | |- \_\_init\_\_.py		Used to mark directory as Python package
-| | |- database_copy.py		Handles all database copy actions
-| | |- database_empty.py	Handles all database delete actions
-| | |- database_get.py		Handles all database get actions
-| | |- database_insert.py	Handles all database insert actions
-| | |- database_merge.py	Handles all database merge actions
-| | |- database.py			Parent file for all the other database_\*.py files
-| |- objects				Containing all source files related to text files
-| | |- \_\_init\_\_.py		Used to mark directory as Python package
-| | |- activities.py		Handles all activity related actions
-| | |- blogs.py				Handles all blog related actions
-| | |- books.py				Handles all book related actions
-| | |- events.py			Handles all event related actions
-| | |- items.py				Base class for the other files in this directory
-| | |- locations.py			Handles all location related actions
-| | |- notes.py				Handles all note related actions
-| | |- peoples.py			Handles all people related actions
-| | |- sources.py			Handles all source related actions
-| | |- specials.py			Handles all special related actions
-| |- \_\_init\_\_.py		Used to mark directory as Python package
-| |- commands.py			Handles the commands given in main.py
-|- \_\_init\_\_.py			Used to mark directory as Python package
-|- main.py					Main file ran by Python, used to put commands in
-
+```
+|- files			Text file directory
+|  |- translate_nl		Directory for all Dutch text files (default language)
+|  |- translate_en		Directory for all English text files
+|- sql				SQL file directory
+|  |- bible.sql			The SQL file used to import/export the database
+|- src				Python source file directory
+|  |- checks			Containing all source files related to checking the database
+|  |  |- __init__.py		Used to mark directory as Python package
+|  |  |- database_check.py	Unfinished stub for checking the database contents
+|  |- database			Containing all source files related to accessing the database
+|  |  |- __init__.py		Used to mark directory as Python package
+|  |  |- database_copy.py	Handles all database copy actions
+|  |  |- database_empty.py	Handles all database delete actions
+|  |  |- database_get.py	Handles all database get actions
+|  |  |- database_insert.py	Handles all database insert actions
+|  |  |- database_merge.py	Handles all database merge actions
+|  |  |- database.py		Parent file for all the other database_\*.py files
+|  |- objects			Containing all source files related to text files
+|  |  |- __init__.py		Used to mark directory as Python package
+|  |  |- activities.py		Handles all activity related actions
+|  |  |- blogs.py		Handles all blog related actions
+|  |  |- books.py		Handles all book related actions
+|  |  |- events.py		Handles all event related actions
+|  |  |- items.py		Base class for the other files in this directory
+|  |  |- locations.py		Handles all location related actions
+|  |  |- notes.py		Handles all note related actions
+|  |  |- peoples.py		Handles all people related actions
+|  |  |- sources.py		Handles all source related actions
+|  |  |- specials.py		Handles all special related actions
+|  |- __init__.py		Used to mark directory as Python package
+|  |- commands.py		Handles the commands given in main.py
+|- __init__.py			Used to mark directory as Python package
+|- main.py			Main file ran by Python, used to put commands in
+```
