@@ -12,3 +12,4 @@
 	- [Project goal](https://github.com/Zowiezo101/TheProDeoProject/wiki/Website-goal)
 * [Current status](https://github.com/Zowiezo101/TheProDeoProject/wiki/Current-status)
 * [Future goals](https://github.com/Zowiezo101/TheProDeoProject/wiki/Future-goals)
+* [Final words](https://github.com/Zowiezo101/TheProDeoProject/wiki/Final-words)

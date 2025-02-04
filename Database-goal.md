@@ -11,10 +11,7 @@ Defining an endstate for the database is a very difficult thing to do, as you do
 - [ ] Have a list of sources that are used to gather all the information and link these sources to the corresponding info in the database.
 - [ ] Per event, person, location or other thing mentioned in the Bible, have a list of Bible verses where they are mentioned. 
 
-### Database helper
-- Add checks to the database helper
-
 ## Current progress
 Unfortunately, I haven't been able to check any of the boxes yet. But I've been working on all of the goals mentioned above and have many, many people and locations in the database and all the Bible books. It's a lot of information to work with and I've been mostly focusing on the development environment to make it easier to fill and read the database, and the website to show the database to others. Aside from that, life has gotten in the way. I needed to work, got chronically ill, had a lot of things to work through and eventually I just started seeing this project as a big chore instead of a love letter.
 
-For more details on what needs to happen, I've kept the issues in GitHub and transfered them all to this repository. Most of the work that needs to be done is checking the database contents using the database helper, and filling and translating the database.
+Another thing is that the database helper currently does not have working checks for the database. There is a stub created that can be build upon, but the database contents can't be checked yet for invalid data. For more details on what needs to happen, I've kept the issues in GitHub and transfered them all to this repository. Most of the work that needs to be done is checking the database contents using the database helper, and filling and translating the database.

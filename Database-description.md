@@ -1,8 +1,5 @@
 Tables from database helper:
-
-Replace aka with book for events and activities
-Replace activitys with activities
-add people_to_book, location_to_book and special_to_book
+* Also which text files correspond to which tables
 
 activity_to_aka
 activity_to_event
