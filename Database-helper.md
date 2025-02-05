@@ -51,6 +51,7 @@ Try to keep the following suggestions in mind when using different commands than
 When creating new records or deleting records in any of the main tables, the linked tables need to be updated as well. To make this process a lot easier, I've added text file commands to the database helper for the main tables. These commands are simple symbols added to the ID of records in the text files, to instruct the database helper to add/copy/delete or merge the corresponding records. These commands will NOT work on text files for link tables or other languages, only for the main tables and default language.
 
 ### Commands:
+
 | Command | Symbol | Description |
 | --- | --- | --- |
 | New | `-1` or empty | By leaving the ID field empty or using a `-1` as ID, the database helper will create a valid and unused ID for this new record. |

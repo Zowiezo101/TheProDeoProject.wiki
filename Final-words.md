@@ -16,7 +16,7 @@ These projects are meant to help whoever needs what the projects have to offer. 
 
 If costs ever get too high, it's fine to try and find ways to earn some coins here and there. But it should never interfere with staying user-friendly, be forced on users or be any form of "pay2win". However, users are free to donate whenever they feel like.
 
-## About me:
+## About me
 I am an enthusiastic christian who has many dreams and ideas to help people understand the Bible better. Unfortunately, I'm just a single person with limited abilities due to chronic illnesses, so for now I have to shelf the this project. 
 
 Christians don't have the best reputation of being accepting of others. Which is funny, because Jesus usually hang out with the underdogs and anyone who was rejected by society. God is the source of love and life and I believe He's in everything that contains love. People might know Him under different names, shapes or forms, but if something contains love, you can be certain He's there. He's the source of it after all. Out of love I try to respect all beliefs and life visions, but I won't always respect and accept all behaviors and actions. 
