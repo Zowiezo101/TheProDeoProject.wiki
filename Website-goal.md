@@ -1,0 +1,1 @@
+Make sure website is compatible with as much browsers as possible
