@@ -31,5 +31,5 @@ To find out more about Docker and how it works, I suggest reading some more info
 Keep in mind that the Docker engine needs to be turned on in order to run the commands from steps 4, 5 and 7, otherwise You'll get an error.
 
 You now have the bare bones development set-up to start working on both projects, though you will need to do some more work to have all website components working properly. 
-* For the Google Maps API on the website, you will need to generate an API key. How to do this, is explained [here](https://developers.google.com/maps/documentation/javascript/get-api-key). Without this key, the worldmap data will be loaded, but not the map.
+* For the Google Maps API on the website, you will need to generate an API key. How to do this, is explained [here](https://developers.google.com/maps/documentation/javascript/get-api-key). Without this key, you'll get to see a developers version of the map.
 * To have the contact form working properly on the website, you need to insert login credentials to be used for sending emails. If you have a Google account, this won't work by using your own credentials. You can create a special password [here](https://myaccount.google.com/apppasswords) to be used by PHPMailer and use smtp.gmail.com as `EMAIL_HOST`.
