@@ -28,7 +28,7 @@ To find out more about Docker and how it works, I suggest reading some more info
 6. Go to `database` and copy `main.py_sample` to `main.py`
 7. Go back to the root of the repository and run `docker compose -f docker\compose-python.yaml up` to initialize the database development environment. More on how this environment works can be found in the [database helper](https://github.com/Zowiezo101/TheProDeoProject/wiki/Database-Helper) chapter.
 
-Keep in mind that the Docker engine needs to be turned on in order to run the commands from steps 4, 5 and 7, otherwise You'll get an error.
+Keep in mind that the Docker engine needs to be turned on in order to run the commands from steps 4, 5 and 7, otherwise you'll get an error.
 
 You now have the bare bones development set-up to start working on both projects, though you will need to do some more work to have all website components working properly. 
 * For the Google Maps API on the website, you will need to generate an API key. How to do this, is explained [here](https://developers.google.com/maps/documentation/javascript/get-api-key). Without this key, you'll get to see a developers version of the map.
