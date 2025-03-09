@@ -85,7 +85,7 @@ With the following JSON body:
 
 - `DELETE /api/blogs/[ID]`
 
-*** Important ***
+#### ***Important***
 When using the blog account or updating the blogs via the API, don't forget to export the database into the SQL file using the database helper. Otherwise you'd might lose your created blogs when the database gets overwritten
 
 ### Items
@@ -135,7 +135,7 @@ Not my best work, but this directory was an attempt to make the PHP code more ob
 | About Us | AboutUsPage | `src/modules/AboutUsPage` |
 | Contact | ContactPage | `src/modules/ContactPage` |
 
-Most of these page submodules consists out of other submodules and even subsubmodules stored in the `Parts` folder in their respective directory. The `TabPage`, `ItemPage` and `MapPage` modules are used by multiple pages and this have a `Tabs`, `Items` and `Maps` folder respectively to store content for the seperate pages.
+Most of these page submodules consists out of other submodules and even subsubmodules stored in the `Parts` folder in their respective directory. The `TabPage`, `ItemPage` and `MapPage` modules are used by multiple pages and these have a `Tabs`, `Items` and `Maps` folder respectively to store content for the seperate pages.
 
 All modules are extensions of the `Module` class in `src/modules/shapes/Module.php`.
 
@@ -150,7 +150,7 @@ The Mapmaker API consists out of 3 Javascript files:
 It's not perfect, but I had to create this API from scratch. The calculations are slightly bugged, as for the larger familytrees there are large gaps between people from the same generation. It's very difficult to debug this, as there is a lot of recursive calculations being done and the tree is VERY big. If there ever is a library or API that does the job, I highly suggest using that instead.
 
 ## settings.conf
-Settings.conf is a PHP file in disguise. When you open the file with a text editor, you can see that most of the variables are set using the global $_ENV variable. This global variable is populated by docker with the contents of the .env file you've created to get the whole project working.
+`settings.conf` is a PHP file in disguise. When you open the file with a text editor, you can see that most of the variables are set using the global `$_ENV` variable. This global variable is populated by docker with the contents of the `.env` file you've created to get the whole project working.
 
-When the website is moved to a webhost, the $_ENV variable is unknown or unset and either must be set by configuring the webhost to set this var, or by editing the settings.conf file to use hard-coded string values instead. This is only necessary for the settings.conf file on the webhost.
+When the website is moved to a webhost, the `$_ENV` variable is unknown or unset and either must be set by configuring the webhost to set this var, or by editing the `settings.conf` file to use hard-coded string values instead. This is only necessary for the `settings.conf` file on the webhost.
 
