@@ -1,6 +1,5 @@
 * [Home](https://github.com/Zowiezo101/TheProDeoProject/wiki/Home)
 * [Getting started](https://github.com/Zowiezo101/TheProDeoProject/wiki/Getting-started)
-* [Docker]
 * [Database](https://github.com/Zowiezo101/TheProDeoProject/wiki/Database)
 	- [Necessary knowledge & tools](https://github.com/Zowiezo101/TheProDeoProject/wiki/Database-needed)
 	- [Database helper](https://github.com/Zowiezo101/TheProDeoProject/wiki/Database-Helper)
