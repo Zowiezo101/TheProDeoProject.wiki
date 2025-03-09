@@ -11,7 +11,7 @@ To at least understand the website, you will need to know each of the following 
 The last topic you need to have knowledge on is **Git**. Since this project is stored on GitHub, I'd like to assume you at least have the slightest knowledge on what Git is and what it's used for. But just in case you don't know what Git is and like to learn more, I've included this section to give you the basic explanation. Git is a [version control system](https://git-scm.com/book/ms/v2/Getting-Started-About-Version-Control). It allows you to track changes made to your files and easily save and share these changes. It gives you an overview of all the progress and changes you've made and allows you to revert any changes you've made. For a more detailed explanation, you can read more on their own website [here](https://git-scm.com/).
 
 ### Optional
-While not fully necessary, it's useful to have some knowledge on Docker, and adviced to to know more about CRUD APIs and the used Javascript libraries mentioned in [Directory structure and code](https://github.com/Zowiezo101/TheProDeoProject/wiki/Website-description).
+While not fully necessary, it's useful to have some knowledge on Docker, and adviced to to know more about CRUD APIs and the used Javascript libraries imported in `website/www/src/template/imports.php`.
 
 ## Tools
 Aside from the tools mentioned in [Getting started](https://github.com/Zowiezo101/TheProDeoProject/wiki/Getting-started) you only need to have a browser to access the website that can install the extension called "Xdebug Chrome Extension". Chrome is a great suggestion, but you should also be able to use Brave, Firefox and Edge (though some parts of the website may behave differently as not all browsers support all technologies used).
