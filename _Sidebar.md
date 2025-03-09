@@ -10,5 +10,4 @@
 	- [Website helper](https://github.com/Zowiezo101/TheProDeoProject/wiki/Website-Helper)
 	- [Directory structure and code](https://github.com/Zowiezo101/TheProDeoProject/wiki/Website-description)
 	- [Project goal](https://github.com/Zowiezo101/TheProDeoProject/wiki/Website-goal)
-* [Future goals](https://github.com/Zowiezo101/TheProDeoProject/wiki/Future-goals)
 * [Final words](https://github.com/Zowiezo101/TheProDeoProject/wiki/Final-words)
